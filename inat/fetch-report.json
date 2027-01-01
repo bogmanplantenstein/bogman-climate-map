@@ -1,78 +1,78 @@
 {
-  "generated": "2026-12-01T20:22:38.087Z",
+  "generated": "2027-01-01T10:39:27.597Z",
   "genera": {
     "Aldrovanda": {
-      "fetched": 135,
-      "expected": 139,
+      "fetched": 137,
+      "expected": 141,
       "failed": []
     },
     "Byblis": {
-      "fetched": 429,
-      "expected": 434,
+      "fetched": 432,
+      "expected": 437,
       "failed": []
     },
     "Cephalotus": {
-      "fetched": 403,
-      "expected": 419,
+      "fetched": 426,
+      "expected": 442,
       "failed": []
     },
     "Darlingtonia": {
-      "fetched": 5363,
-      "expected": 5412,
+      "fetched": 5395,
+      "expected": 5444,
       "failed": []
     },
     "Dionaea": {
-      "fetched": 3433,
-      "expected": 3541,
+      "fetched": 3466,
+      "expected": 3575,
       "failed": []
     },
     "Drosera": {
-      "fetched": 196905,
-      "expected": 198856,
+      "fetched": 198757,
+      "expected": 200710,
       "failed": []
     },
     "Drosophyllum": {
-      "fetched": 483,
-      "expected": 499,
+      "fetched": 485,
+      "expected": 501,
       "failed": []
     },
     "Genlisea": {
-      "fetched": 276,
-      "expected": 279,
+      "fetched": 284,
+      "expected": 287,
       "failed": []
     },
     "Heliamphora": {
-      "fetched": 147,
-      "expected": 159,
+      "fetched": 151,
+      "expected": 163,
       "failed": []
     },
     "Nepenthes": {
-      "fetched": 14027,
-      "expected": 14426,
+      "fetched": 14234,
+      "expected": 14636,
       "failed": []
     },
     "Pinguicula": {
-      "fetched": 44921,
-      "expected": 45772,
+      "fetched": 45079,
+      "expected": 45930,
       "failed": []
     },
     "Roridula": {
-      "fetched": 297,
-      "expected": 306,
+      "fetched": 315,
+      "expected": 324,
       "failed": []
     },
     "Sarracenia": {
-      "fetched": 70334,
-      "expected": 71835,
+      "fetched": 70607,
+      "expected": 72124,
       "failed": []
     },
     "Utricularia": {
-      "fetched": 72635,
-      "expected": 73379,
+      "fetched": 73493,
+      "expected": 74229,
       "failed": []
     }
   },
-  "totalRequests": 3095,
-  "totalObs": 409788,
-  "durationMin": 78
+  "totalRequests": 3122,
+  "totalObs": 413261,
+  "durationMin": 67
 }
